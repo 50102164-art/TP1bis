@@ -15,11 +15,21 @@ public class HomeController : Controller
 
     public IActionResult Index()
     {
+        Complejo complejo = new Complejo();
+        ViewBag.complejo = complejo.GetCabañas();
         return View();
     }
 
     public IActionResult Privacy()
     {
+        return View();
+    }
+
+    public IActionResult infoCabaña(int id)
+    {
+        Complejo complejo = new Complejo();
+        ViewBag.cabaña = complejo.GetCabaña(id);
+        ViewBag.id = id;
         return View();
     }
 
