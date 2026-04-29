@@ -18,4 +18,26 @@ public class Cabaña{
         this.fotos = fotos;
         this.ambientes = ambientes;
     }
+    public string GetFotoCabaña(){
+        if(fotos.Count >= 1) return fotos[0];
+        else return null;
+    }
+    public int GetID(){
+        return id;
+    }
+    public int GetNombre(){
+        return Nombre;
+    }
+    public string GetDescripcion(){
+        return descripcion;
+    }
+    public int GetCapacidad(){
+        return capacidad;
+    }
+    public List<string> GetFotos(){
+        return fotos;
+    }
+    public List<string> GetAmbientes(){
+        return ambientes;
+    }
 }

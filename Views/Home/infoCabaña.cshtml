@@ -1,0 +1,16 @@
+@{
+    ViewData["Title"] = "Home Page";
+}
+@{string nombre = ViewBag.cabaña.GetNombre();} 
+<h3> La info de @nombre es:</h3>
+<p>El ID es: @ViewBag.id</p>
+<p>La descripción general es: @ViewBag.cabaña.GetDescripcion()</p>
+<p>La capacidad es: @ViewBag.cabaña.GetCapacidad()</p>
+<h4>Galería</h4>
+@foreach (string foto in ViewBag.cabaña.GetFotos()){
+    <img src="/imagenes/@foto" alt="@nombre">
+}
+<h4>Ambientes</h4>
+@foreach (string amb in @ViewBag.cabaña.GetAmbientes()){
+    <p>@ambientes</p>
+}

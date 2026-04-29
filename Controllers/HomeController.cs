@@ -16,7 +16,7 @@ public class HomeController : Controller
     public IActionResult Index()
     {
         Complejo complejo = new Complejo();
-        ViewBag.complejo = complejo.GetCabañas();
+        ViewBag.cabañas = complejo.GetCabañas();
         return View();
     }
 
