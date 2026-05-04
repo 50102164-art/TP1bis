@@ -25,8 +25,8 @@ public class Cabaña{
     public int GetID(){
         return id;
     }
-    public int GetNombre(){
-        return Nombre;
+    public string GetNombre(){
+        return nombre;
     }
     public string GetDescripcion(){
         return descripcion;
